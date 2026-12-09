@@ -6,7 +6,7 @@ I really like analyzing things and finding explanations in data, it's what I do 
 
 (Even when I'm not coding, the pattern recognition loves that.)
 
-My main tech stack is Google Sheets, SQL (BigQuery / MySQL) and Python (Pandas, NumPy, Matplotlib). My favourite tools are Power BI, Tableau and my trusty notebook.
+My main tech stack is Google Sheets, SQL (BigQuery / MySQL) and Python (Pandas, NumPy, Matplotlib). My favourite tools are Power BI, and my trusty notebook.
 
 Those are my latest [Data Analysis projects](put link here)
 
